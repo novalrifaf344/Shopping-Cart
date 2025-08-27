@@ -1,29 +1,38 @@
 .product-list {
-    flex: 1;
-    padding: 0 20px;
-  }
-  
-  .product-list-title {
-    text-align: center;
-  }
-  
-  .product-list-items {
-    list-style: none;
-    padding: 0;
-  }
-  
-  .product-list-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 10px;
-  }
-  
-  .add-to-cart-btn {
-    background-color: #007bff;
-    color: #fff;
-    border: none;
-    padding: 5px 10px;
-    border-radius: 5px;
-    cursor: pointer;
-  }
+  flex: 1;
+  padding: 0 20px;
+}
+
+.product-list-title {
+  text-align: center;
+}
+
+.product-list-items {
+  list-style: none;
+  padding: 0;
+}
+
+.product-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+/* Base button style */
+.add-to-cart-btn {
+  background-color: #007bff; /* blue */
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* When item already added: turn button green but keep it readable even if disabled */
+.add-to-cart-btn.added,
+.add-to-cart-btn:disabled {
+  background-color: #28a745; /* green */
+  opacity: 1;                 /* override browser dimming for disabled */
+  cursor: default;
+}

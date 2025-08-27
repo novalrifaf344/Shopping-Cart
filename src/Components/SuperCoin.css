@@ -1,0 +1,13 @@
+.super-coins {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.super-coins-title {
+  margin-bottom: 4px;
+}
+
+.super-coins-info {
+  font-size: 0.9rem;
+  color: #444;
+}
